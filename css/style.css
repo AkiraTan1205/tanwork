@@ -1,0 +1,105 @@
+@charset "UTF-8";
+
+body {
+    font-size: 25px;
+    font-family: cursive;
+}
+#home {
+    background-image: url(../img/bg.jpg);
+}
+.bg {
+    background-size: 100%;
+    background-repeat: repeat;
+}
+h1 {
+    color: rgb(87, 47, 169);
+    width: 100%;
+    animation: title 5s infinite;
+}
+h3 {
+    text-align: center;
+    margin-top: 5%;
+    color: yellow;
+}
+.abcd {
+    font-size: 1.5em;
+    list-style-type: none;
+    margin-top: 40px;
+}
+.abcd li {
+    margin-left: 10px;
+}
+.abcd a:hover {
+    color: #0bd;
+}
+.HP {
+    font-size: 3em;
+    font-weight: normal;
+    font-family: 'Yuji Syuku', serif;
+}
+footer {
+  background-color: rgb(218, 179, 140);
+  text-align: center;
+}
+footer p {
+  color: rgb(201, 240, 212);
+  font-size: 1em;
+}
+
+@keyframes title{
+  10%{
+    background-color: mediumvioletred;
+  }
+  20%{
+    background-color: orange;
+  }
+  30%{
+    background-color: lightyellow;
+  }
+  50%{
+    border-radius: 100%;
+  }
+  60%{
+    background-color: lightgreen;
+  }
+  70%{
+    background-color: cyan;
+  }
+  80%{
+    background-color: lightblue;
+  }
+  90%{
+    background-color: mediumpurple;
+  }
+}
+
+/* 640px以下の幅に適用される */
+@media (max-width:640px){
+  li{
+    font-size: 80%;
+    margin-top: 10px;
+  }
+  .HP{
+    font-size: 150%;
+  }
+}
+/* 640px以上、1024px以下の幅に適用される */
+@media (min-width:640px){
+  li{
+    font-size: 100%;
+    margin-top: 10px;
+  }
+  .HP{
+    font-size: 200%;
+  }
+}
+/* 1024px以上の幅に適用される */
+@media (min-width:1024px){
+  li{
+    font-size: 150%;
+    margin-top: 10px;
+  }
+  .HP{
+    font-size: 300%;
+  }
+}

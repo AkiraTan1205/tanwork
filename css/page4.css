@@ -1,0 +1,140 @@
+@charset "UTF-8";
+
+.flex-container{
+  width: 100%;
+  height: 150px;
+  background: lightgoldenrodyellow;
+  font-size: 15px;
+  font-family: cursive;
+  opacity: 0.8;
+}
+.item {
+  text-align: center;
+  align-self: center;
+  line-height: 55px;
+  animation: title 5s infinite;
+}
+div{
+  display:flex;
+  flex-flow: row wrap;
+  justify-content: space-around;
+  width: 20%;
+  height: 30%;
+}
+.qqq{
+    transition: width 600ms ease 0.1s;
+}
+body{
+    background-image: url(../img/p4.png);
+    background-size: 100%;
+    background-repeat: repeat;
+}
+.HP {
+    text-align: center;
+    margin-top: 5%;
+    color: rgb(40, 71, 243);
+    font-size: 35px;
+    font-family: 'Yuji Syuku', serif;
+}
+.UUU{
+    width: 1000px;
+    height: 200px;
+    border-radius: 50%;
+    line-height: 10px;
+    border:3px solid pink;
+    float: top;
+    animation: ttt 5s infinite;
+    margin: 50px 30px 30px 50px;
+}
+footer {
+  background-color: rgb(218, 179, 140);
+  text-align: center;
+}
+footer p {
+  color: rgb(201, 240, 212);
+  font-size: 1em;
+}
+
+@keyframes ttt{
+  50%{
+    width: 30%;
+  }
+}
+@keyframes title{
+  10%{
+    background-color: mediumvioletred;
+  }
+  20%{
+    background-color: orange;
+  }
+  30%{
+    background-color: lightyellow;
+  }
+  50%{
+    border-radius: 100%;
+  }
+  60%{
+    background-color: lightgreen;
+  }
+  70%{
+    background-color: cyan;
+  }
+  80%{
+    background-color: lightblue;
+  }
+  90%{
+    background-color: mediumpurple;
+  }
+}
+/* 640px以下の幅に適用される */
+@media (max-width:640px){
+  div{
+      display:flex;
+      flex-direction: column;
+      flex-wrap: nowrap;
+      justify-content: space-around;
+      width: 80%;
+      height: 15%;
+    }
+    .UUU{
+      width: 40%;
+      height: 10%;
+    }
+    .HP{
+      font-size: 50%;
+    }
+}
+/* 640px以上、1024px以下の幅に適用される */
+@media (min-width:640px){
+  div{
+      display:flex;
+      flex-flow: row wrap;
+      justify-content: space-around;
+      width: 40%;
+      height: 30%;
+    }
+    .UUU{
+      width: 40%;
+      height: 10%;
+    }
+    .HP{
+      font-size: 150%;
+    }
+}
+/* 1024px以上の幅に適用される */
+@media (min-width:1024px){
+  div{
+      display:flex;
+      flex-flow: row wrap;
+      justify-content: space-around;
+      width: 20%;
+      height: 30%;
+    }
+    .UUU{
+      width: 40%;
+      height: 10%;
+    }
+    .HP{
+      font-size: 180%;
+    }
+}

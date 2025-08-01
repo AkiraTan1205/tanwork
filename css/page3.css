@@ -1,0 +1,96 @@
+@charset "UTF-8";
+
+h4{
+    background-color: mediumslateblue;
+    width: 300px;
+    height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+h4:hover{
+    background-color: lightskyblue;
+    width: 500px;
+    text-align: center;
+    border-radius: 50%;
+}
+.qqq{
+    transition: width 600ms ease 0.1s;
+    margin: 50px 10px 10px 800px;
+}
+.HP {
+    text-align: center;
+    margin-top: 5%;
+    color: royalblue;
+    font-size: 30px;
+    font-family: 'Yuji Syuku', serif;
+}
+.color{
+    color: red;
+}
+body{
+    background-image: url(../img/p3.png);
+    background-size: 100%;
+    background-repeat: repeat;
+}
+div{
+    width: 480px;
+    height: 40px;
+    margin: 10px 10px 10px 10px;
+}
+.LLL{
+    width: 500px;
+}
+.YY:hover{
+    color: turquoise;
+}
+footer {
+  background-color: rgb(218, 179, 140);
+  text-align: center;
+}
+footer p {
+  color: rgb(201, 240, 212);
+  font-size: 1em;
+}
+
+/* 640px以下の幅に適用される */
+@media (max-width:640px){
+  .HP {
+    font-size: 150%;
+  }
+  div{
+    width: 10%;
+    height: 10%;
+    margin: 10%;
+  }
+  .qqq{
+    margin: 10%;
+  }
+}
+/* 640px以上、1024px以下の幅に適用される */
+@media (min-width:640px){
+  .HP{
+    font-size: 200%;
+  }
+  div{
+    width: 20%;
+    height: 10%;
+    margin: 10%;
+  }
+  .qqq{
+    margin: 10%;
+  }
+}
+/* 1024px以上の幅に適用される */
+@media (min-width:1024px){
+  .HP{
+    font-size: 300%;
+  }
+  div{
+    width: 30%;
+    height: 10%;
+    margin: 10%;
+  }
+  .qqq{
+    margin: 10%;
+  }
+}
